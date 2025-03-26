@@ -30,7 +30,7 @@ const order = {
   converted_amount: 0,
   converted_currency_code: null,
   status: null,
-  activity_initiator: "Alif mobi",
+  activity_initiator: "mobi",
 };
 
 const op1 = {
@@ -51,7 +51,7 @@ const op1 = {
   converted_amount: TJS_AMOUNT,
   converted_currency_code: "TJS",
   status: null,
-  activity_initiator: "Alif mobi",
+  activity_initiator: "mobi",
 };
 
 const op2 = {
@@ -72,7 +72,7 @@ const op2 = {
   converted_amount: USD_AMOUNT,
   converted_currency_code: "USD",
   status: null,
-  activity_initiator: "Alif mobi",
+  activity_initiator: "mobi",
 };
 
 const op3 = {
@@ -93,7 +93,7 @@ const op3 = {
   converted_amount: TJS_AMOUNT,
   converted_currency_code: "TJS",
   status: null,
-  activity_initiator: "Alif mobi",
+  activity_initiator: "mobi",
 };
 
 const op4 = {
@@ -114,7 +114,7 @@ const op4 = {
   converted_amount: USD_AMOUNT,
   converted_currency_code: "USD",
   status: null,
-  activity_initiator: "Alif mobi",
+  activity_initiator: "mobi",
 };
 
 const updateOrder = {
@@ -124,7 +124,7 @@ const updateOrder = {
 
 const token = "$2y$10$3MDN1E5628ZPQNwCveQ2C.IvadGKUIQ68UKY9zNarwec6m3ciZxfW";
 
-fetch("https://testapicore22.alif.tj/api/v2/alif_mobi/fx-order", {
+fetch("https://core.test/api/v2/mobi/fx-order", {
   method: "POST",
   body: JSON.stringify(order),
   headers: {
@@ -136,7 +136,7 @@ fetch("https://testapicore22.alif.tj/api/v2/alif_mobi/fx-order", {
   .then((data) => console.log(data))
   .then(() => {
     return fetch(
-      "https://testapicore22.alif.tj/api/v2/alif_mobi/deposit/fx-operation",
+      "https://core.test/api/v2/mobi/deposit/fx-operation",
       {
         method: "POST",
         body: JSON.stringify(op3),
@@ -151,7 +151,7 @@ fetch("https://testapicore22.alif.tj/api/v2/alif_mobi/fx-order", {
   .then((data) => console.log(data))
   .then(() => {
     return fetch(
-      "https://testapicore22.alif.tj/api/v2/alif_mobi/deposit/fx-operation",
+      "https://core.test/api/v2/mobi/deposit/fx-operation",
       {
         method: "POST",
         body: JSON.stringify(op2),
@@ -166,7 +166,7 @@ fetch("https://testapicore22.alif.tj/api/v2/alif_mobi/fx-order", {
   .then((data) => console.log(data))
   .then(() => {
     return fetch(
-      "https://testapicore22.alif.tj/api/v2/alif_mobi/deposit/fx-operation",
+      "https://core.test/api/v2/mobi/deposit/fx-operation",
       {
         method: "POST",
         body: JSON.stringify(op1),
@@ -181,7 +181,7 @@ fetch("https://testapicore22.alif.tj/api/v2/alif_mobi/fx-order", {
   .then((data) => console.log(data))
   .then(() => {
     return fetch(
-      "https://testapicore22.alif.tj/api/v2/alif_mobi/deposit/fx-operation",
+      "https://core.test/api/v2/deposit/fx-operation",
       {
         method: "POST",
         body: JSON.stringify(op4),
@@ -196,7 +196,7 @@ fetch("https://testapicore22.alif.tj/api/v2/alif_mobi/fx-order", {
   .then((data) => console.log(data))
   .then(() => {
     return fetch(
-      "https://testapicore22.alif.tj/api/v2/alif_mobi/fx-order",
+      "https://core.test/api/v2/test/fx-order",
       {
         method: "PUT",
         body: JSON.stringify(updateOrder),
